@@ -1,0 +1,83 @@
+body {
+  background-color: #f8f9fa;
+  font-family: "Poppins", sans-serif;
+}
+
+.todo-card {
+  max-width: 600px;
+  border-radius: 1rem;
+}
+
+.list-group-item {
+  border: none;
+  border-bottom: 1px solid #eee;
+}
+
+.list-group-item:last-child {
+  border-bottom: none;
+}
+
+.form-control {
+  border-radius: 0.5rem;
+}
+
+.btn-primary {
+  border-radius: 0.5rem;
+}
+
+input[type="checkbox"]:checked + span {
+  color: #6c757d;
+}
+
+.card-footer {
+  background-color: #f1f1f1;
+}
+
+.text-decoration-line-through {
+  color: #6c757d !important;
+}
+
+/* Hero Section Upgrade */
+.hero-section {
+  background: linear-gradient(135deg, #7f00ff, #e100ff);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+}
+
+/* Fixed, Glassy Navigation Bar */
+.hero-section {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(126, 0, 255, 0.7); /* semi-transparent purple */
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  border-bottom-left-radius: 1rem;
+  border-bottom-right-radius: 1rem;
+  z-index: 1000;
+}
+
+.hero-section .navbar-brand {
+  color: #fff !important;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Add some top padding so content isn't hidden behind navbar */
+body {
+  padding-top: 90px;
+}
+
+.hero-section .navbar-brand {
+  color: #fff !important;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+body {
+  background: linear-gradient(180deg, #f9f5ff 0%, #ffffff 100%);
+  min-height: 100vh;
+}
